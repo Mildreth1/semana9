@@ -1,0 +1,9 @@
+Sistema operativo: Es la capa de software base que administra los recursos de hardware de la máquina, permitiendo crear archivos, gestionar redes y ejecutar la terminal de comandos.
+
+Node.js: Es el entorno de ejecución de JavaScript del lado del servidor que permite procesar scripts de backend, instalar módulos de terceros mediante npm y gestionar múltiples conexiones.
+
+Aplicación server.js: Es nuestro archivo de código principal escrito en JavaScript, donde configuramos las rutas del backend, los endpoints solicitados por los usuarios y la lógica de la API.
+
+Puerto: Es el canal virtual específico dentro de la red (en este caso el puerto 3000) por el cual el servidor escucha activamente las solicitudes de datos entrantes del cliente.
+
+Logs: Son archivos de texto o registros históricos que guarda el servidor para documentar los eventos del sistema, los accesos recibidos y los posibles errores de código generados en tiempo real.

@@ -1,0 +1,10 @@
+Cuando se ejecuta el comando 'node server.js' en la terminal, Node.js interpreta el código y levanta el proceso del servidor Express de forma local en la máquina.
+
+En la terminal aparece de inmediato el mensaje informativo: "Servidor ejecutándose en puerto 3000", indicando que el proceso quedó en escucha activa de peticiones HTTP.
+
+Al visitar en el navegador o enviar una consulta a la ruta '/estado', el servidor intercepta la solicitud en el endpoint correspondiente y devuelve un objeto estructurado en formato JSON con los datos del estado del servicio de la siguiente forma:
+
+{
+  "estado": "Servidor funcionando",
+  "servicio": "API comunitaria"
+}
